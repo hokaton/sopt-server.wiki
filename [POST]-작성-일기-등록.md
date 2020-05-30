@@ -47,7 +47,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "입력값에 null value"
+    "message": "필요한 값이 없습니다"
 }
 ```
 
