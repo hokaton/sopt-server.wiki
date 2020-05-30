@@ -32,7 +32,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "일기 작성 성공"
+    "message": "일기 등록 성공"
 }
 ```
 
