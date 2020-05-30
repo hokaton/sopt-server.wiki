@@ -28,7 +28,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "달력 조회 성공",
+    "message": "일기 리스트 조회 성공",
     "data":[
         {
             "diary_title": "제목1",
