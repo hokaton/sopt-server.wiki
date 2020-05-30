@@ -55,7 +55,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다"
+    "message": "파라미터 값이 잘못되었습니다"
 }
 ```
 
