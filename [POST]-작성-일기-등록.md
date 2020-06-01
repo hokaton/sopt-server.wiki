@@ -11,9 +11,9 @@
 ```json
 {
   "uid": "uid",
-  "diary_title": "양식 먹은 날",
+  "diary_title": "푸들이랑 리조또 옴뇸뇸",
   "icon_category": "양식",
-  "diary_content": "양식이 최고야"
+  "diary_content": "푸들도 리조또도 최고야"
 }
 ```
 
