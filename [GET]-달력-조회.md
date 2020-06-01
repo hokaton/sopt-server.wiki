@@ -49,7 +49,7 @@
 ### < Fail >
 
 
-- 입력값이 null value인 경우 
+- uid가 올바르지 않은 경우 
 
 ```json
 {
