@@ -33,12 +33,12 @@
         {
             "diary_date": "04-11",
             "diary_write": true,
-            "icon_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
+            "icon_img": "https://user-images.githubusercontent.com/39720852/83339704-6f919100-a30b-11ea-963b-303a2bb13f66.png"
         },
         {
             "diary_date": "05-31",
             "diary_write": true,
-            "icon_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
+            "icon_img": "https://user-images.githubusercontent.com/39720852/83339843-6bb23e80-a30c-11ea-88cd-c1e3c6497a5e.png"
         }
     ]
 }
