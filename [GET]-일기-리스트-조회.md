@@ -31,14 +31,14 @@
     "message": "일기 리스트 조회 성공",
     "data":[
         {
-            "diary_title": "제목1",
-            "diary_content": "내용1",
-            "icon_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
+            "diary_title": "학교앞 떡볶이집",
+            "diary_content": "벤또는 언제나 맛있다. 너무 맛있어서 눈물이 난다....",
+            "icon_img": "https://user-images.githubusercontent.com/39720852/83339898-1dea0600-a30d-11ea-8d19-a0d9f8a86b50.png"
         },
         {
-            "diary_title": "제목2",
-            "diary_content": "내용2",
-            "icon_img": "https://images.unsplash.com/photo-1503249023995-51b0f3778ccf?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=60"
+            "diary_title": "순대국밥 먹은날",
+            "diary_content": "우리집 아파트 아래 순대국밥은 진짜 존맛탱이다....",
+            "icon_img": "https://user-images.githubusercontent.com/39720852/83339887-03179180-a30d-11ea-9544-f523a4d311b4.png"
         }
     ]
 }
